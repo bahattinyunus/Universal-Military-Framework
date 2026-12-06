@@ -242,3 +242,7 @@ Bu repository, modern bir devletin savunma bakanlığı tarafından baz alınabi
 ---
 *© 2026 Universal Military Framework Girişimi. Algoritmik Egemenlik, Milli Beka.*
 *Tüm Hakları Saklıdır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
